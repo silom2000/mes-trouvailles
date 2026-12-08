@@ -1,21 +1,5 @@
 [
   {
-    "code": 1,
-    "title": "Extracteur portable BISSELL SpotClean Pro",
-    "category": "nettoyage",
-    "featured": true,
-    "img": "img/bissell.jpg",
-    "hackMethod": "Technique de pré-détachage ciblé et extraction immédiate : dissoudre la saleté en surface puis aspirer l'humidité en profondeur avant qu'elle ne pénètre la mousse du canapé ou matelas.",
-    "quote": "Efface les taches incrustées de matelas, canapés et sièges auto en 30 secondes.",
-    "verdict": "L'arme absolue contre les taches anciennes. Injection et aspiration puissante sans abîmer les tissus.",
-    "features": [
-      "✓ Idéal matelas, tapis, tissus d'ameublement",
-      "✓ Réservoirs eau propre et eau sale séparés",
-      "✓ Plus de 20 000 avis positifs en France"
-    ],
-    "amazonUrl": "https://link.amazon/A01sEaICp"
-  },
-  {
     "code": 22,
     "title": "Pulvérisateur d'Huile 2-en-1 Anti-UV",
     "category": "cuisine",
