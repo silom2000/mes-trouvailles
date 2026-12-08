@@ -80,54 +80,6 @@
     "amazonUrl": "https://www.amazon.fr/dp/B0B2RM68G2?tag=bertranna-21"
   },
   {
-    "code": 6,
-    "title": "Gel Anti-Imperfections CeraVe",
-    "category": "beaute",
-    "featured": false,
-    "img": "img/prod_6.jpg",
-    "hackMethod": "L'acide salicylique à 2% pénètre directement dans les pores pour les déboucher, tandis que l'argile blanche absorbe le sébum en excès dès le lavage.",
-    "quote": "Les boutons qui reviennent sans cesse ruinent ta peau et ta confiance chaque matin.",
-    "verdict": "Ce gel nettoyant visage et corps dégage les pores dès la première utilisation et lisse visiblement la peau en une seule semaine.",
-    "features": [
-      "✓ Débouche les pores en profondeur dès la première utilisation grâce à l'acide salicylique à 2%",
-      "✓ Matifie et purifie grâce à l'argile blanche qui capte et élimine le sébum en excès",
-      "✓ Préserve la barrière cutanée avec les céramides et apaise les rougeurs via la niacinamide"
-    ],
-    "amazonUrl": "https://www.amazon.fr/dp/B0F3DJ5QCG?tag=bertranna-21"
-  },
-  {
-    "code": 7,
-    "title": "Ruban Double Face Puissant",
-    "category": "bricolage",
-    "featured": false,
-    "img": "img/prod_7.jpg",
-    "hackMethod": "Le ruban double face exploite une adhésion mécanique bilatérale instantanée, créant une liaison invisible entre deux surfaces sans vis, ni colle liquide salissante.",
-    "quote": "Marre de percer des trous pour accrocher vos décos sans abîmer vos murs ?",
-    "verdict": "Ce ruban Art3d amplifie chaque fixation grâce à ses 3 mètres d'adhérence industrielle, pour poser cadres, panneaux et objets en quelques secondes chrono.",
-    "features": [
-      "✓ Fixation ultra-résistante sans perçage ni outillage",
-      "✓ Compatible avec la majorité des surfaces lisses et semi-poreuses",
-      "✓ Retrait propre sans laisser de traces ni résidus"
-    ],
-    "amazonUrl": "https://www.amazon.fr/dp/B09K58K13V?tag=bertranna-21"
-  },
-  {
-    "code": 10,
-    "title": "Détartrant Naturel pour Cafetière",
-    "category": "cuisine",
-    "featured": false,
-    "img": "img/prod_10.jpg",
-    "hackMethod": "L'acide lactique d'origine végétale attaque et dissout chimiquement les dépôts de calcaire sans abîmer les pièces internes de ta machine.",
-    "quote": "Le calcaire détruit silencieusement ta machine à café et gâche chaque tasse que tu prépares.",
-    "verdict": "Utilisé régulièrement, il maintient les performances optimales de ta machine, réduit la consommation d'énergie et garantit un café toujours savoureux.",
-    "features": [
-      "✓ Formule 100% végétale à base d'acide lactique naturel, douce avec les composants de ta machine",
-      "✓ Détartre plus rapidement et efficacement que les produits chimiques classiques du commerce",
-      "✓ Prolonge la durée de vie de ton appareil et préserve le goût authentique de ton café"
-    ],
-    "amazonUrl": "https://www.amazon.fr/dp/B008YETL18?tag=bertranna-21"
-  },
-  {
     "code": 11,
     "title": "Gants Nitrile Noirs Jetables",
     "category": "nettoyage",
