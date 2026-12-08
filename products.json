@@ -16,54 +16,6 @@
     "amazonUrl": "https://link.amazon/A01sEaICp"
   },
   {
-    "code": 2,
-    "title": "Brosse de nettoyage électrique rotative",
-    "category": "nettoyage",
-    "featured": false,
-    "img": "img/brosse.jpg",
-    "hackMethod": "Application d'une émulsion moussante active pour décoller la crasse : la vitesse mécanique pulvérise le calcaire des joints sans aucun frottement manuel épuisant.",
-    "quote": "Nettoie les joints de carrelage et la douche sans se casser le dos ni frotter.",
-    "verdict": "Fait tourner la tête à 350 tours/minute. Les joints noirs redeviennent blancs comme neufs sans effort.",
-    "features": [
-      "✓ Manche télescopique pour ne pas se pencher",
-      "✓ 4 têtes interchangeables incluses",
-      "✓ Batterie rechargeable longue durée"
-    ],
-    "amazonUrl": "https://amzn.to/4yW8hZA"
-  },
-  {
-    "code": 3,
-    "title": "Ruban en cuivre pur anti-limaces",
-    "category": "jardin",
-    "featured": false,
-    "img": "img/cuivre.jpg",
-    "hackMethod": "Barrière électrochimique naturelle en bordure de pots et jardinières : le contact du cuivre avec le mucus crée une micro-décharge répulsive, sans aucun granulé toxique ni poison dangereux pour les animaux.",
-    "quote": "Barrière naturelle infranchissable pour les limaces et escargots sans poison.",
-    "verdict": "Une micro-réaction électrique naturelle repousse immédiatement les nuisibles sans danger pour vos animaux de compagnie.",
-    "features": [
-      "✓ 100% sans produits chimiques ni poison",
-      "✓ Résiste à la pluie et au soleil des années",
-      "✓ Facile à coller autour des pots et potagers"
-    ],
-    "amazonUrl": "https://amzn.to/3V8MkYU"
-  },
-  {
-    "code": 14,
-    "title": "La Pierre d'Argent Universelle",
-    "category": "nettoyage",
-    "featured": false,
-    "img": "img/prod_14.jpg",
-    "hackMethod": "La formule minérale micronisée agit par micro-abrasion douce : elle décolle les dépôts tenaces tout en libérant des agents nettoyants naturels sans produits chimiques.",
-    "quote": "Tu frottes encore et encore, mais les taches tenaces semblent impossibles à faire disparaître !",
-    "verdict": "Certifiée ECOCERT et fabriquée en France, cette pierre remplace des dizaines de produits chimiques et protège durablement chaque surface traitée.",
-    "features": [
-      "✓ Nettoie chrome, inox, carrelage, vitres et acrylique sans rayer grâce à sa micro-abrasion ultra-douce",
-      "✓ Dépose une couche protectrice brillante après chaque passage pour un effet longue durée sur vos surfaces",
-      "✓ Éponge fournie, sans rinçage fastidieux, certifiée ECOCERT — efficace, économique et respectueux de l'environnement"
-    ],
-    "amazonUrl": "https://www.amazon.fr/dp/B00V8RIUKG?tag=bertranna-21"
-  },
-  {
     "code": 33,
     "title": "Huile de Soin Régénérante Bi-Oil",
     "category": "beaute",
