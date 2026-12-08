@@ -16,38 +16,6 @@
     "amazonUrl": "https://www.amazon.fr/dp/B0DJXSFLJ5?tag=bertranna-21"
   },
   {
-    "code": 25,
-    "title": "Pulvérisateur Haute Pression en Laiton",
-    "category": "jardin",
-    "featured": false,
-    "img": "img/prod_25.jpg",
-    "hackMethod": "Infusez des épluchures de pomme de terre dans de l'eau bouillante avec du sel et du liquide vaisselle pour détruire la racine en 48h.",
-    "quote": "Les mauvaises herbes envahissent votre allée et reviennent sans cesse malgré des heures de désherbage ?",
-    "verdict": "Ce pulvérisateur en laiton haute pression résiste aux mélanges naturels et permet de cibler précisément chaque mauvaise herbe sans vous baisser ni vous fatiguer.",
-    "features": [
-      "✓ Buse en laiton et cuivre ultra-résistante à la corrosion",
-      "✓ Jet haute pression réglable pour un ciblage ultra-précis",
-      "✓ Poignée ergonomique qui réduit la fatigue des mains"
-    ],
-    "amazonUrl": "https://www.amazon.fr/dp/B0HLT2FJLF?tag=bertranna-21"
-  },
-  {
-    "code": 26,
-    "title": "Pastilles en Feutre Adhésif",
-    "category": "maison",
-    "featured": false,
-    "img": "img/prod_26.jpg",
-    "hackMethod": "L'odeur forte du baume mentholé agit comme un répulsif olfactif naturel ultra-efficace pour éloigner instantanément votre félin de vos meubles.",
-    "quote": "Vous en avez marre de voir votre chat détruire votre canapé préféré avec ses griffes ?",
-    "verdict": "Appliquez le baume sur ces pastilles en feutre adhésives et cachez-les sous le canapé pour protéger le tissu tout en diffusant l'odeur.",
-    "features": [
-      "✓ Fixation auto-adhésive puissante qui tient fermement sur toutes les surfaces",
-      "✓ Matériau en feutre absorbant idéal pour retenir et diffuser le baume",
-      "✓ Conception discrète pour protéger vos meubles sans jamais abîmer le tissu"
-    ],
-    "amazonUrl": "https://www.amazon.fr/dp/B0H9FCLT3Q?tag=bertranna-21"
-  },
-  {
     "code": 27,
     "title": "Détranspirant Etiaxil Peaux Sensibles",
     "category": "beaute",
