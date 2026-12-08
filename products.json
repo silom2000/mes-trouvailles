@@ -1,37 +1,5 @@
 [
   {
-    "code": 22,
-    "title": "Pulvérisateur d'Huile 2-en-1 Anti-UV",
-    "category": "cuisine",
-    "featured": false,
-    "img": "img/prod_22.jpg",
-    "hackMethod": "La micronisation de l'huile couvre toute la poêle avec 80% de gras en moins, tandis que l'opacité bloque l'oxydation due aux rayons UV.",
-    "quote": "Fini les plats qui baignent dans l'huile et les bouteilles grasses qui rancissent à la lumière.",
-    "verdict": "Ce flacon 2-en-1 en verre foncé combine spray brumisateur et bec verseur tout en protégeant vos meilleures huiles de la dégradation lumineuse.",
-    "features": [
-      "✓ Double fonction ultra-pratique : pulvérisateur fin ou verseur classique",
-      "✓ Verre vert foncé anti-UV pour conserver la fraîcheur de l'huile",
-      "✓ Dosage précis pour une cuisson saine à l'Airfryer ou à la poêle"
-    ],
-    "amazonUrl": "https://www.amazon.fr/dp/B0DJXSFLJ5?tag=bertranna-21"
-  },
-  {
-    "code": 27,
-    "title": "Détranspirant Etiaxil Peaux Sensibles",
-    "category": "beaute",
-    "featured": false,
-    "img": "img/prod_27.jpg",
-    "hackMethod": "Appliqué le soir sur peau parfaitement sèche, son complexe breveté endort les glandes sudoripares pour stopper l'humidité pendant plusieurs jours.",
-    "quote": "Marre des auréoles gênantes qui ruinent vos chemises et détruisent votre confiance en public ?",
-    "verdict": "Ce traitement ciblé remplace vos déodorants quotidiens inefficaces en assurant jusqu'à cinq jours de protection totale avec une seule application.",
-    "features": [
-      "✓ Efficacité cliniquement prouvée de 3 à 5 jours",
-      "✓ Formule CPX haute tolérance sans parfum",
-      "✓ Format bille ultra économique et ciblé"
-    ],
-    "amazonUrl": "https://www.amazon.fr/dp/B086R8LQJ9?tag=bertranna-21"
-  },
-  {
     "code": 28,
     "title": "Spray Peeling Purifiant Medicube",
     "category": "beaute",
