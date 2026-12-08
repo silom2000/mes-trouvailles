@@ -48,22 +48,6 @@
     "amazonUrl": "https://amzn.to/3V8MkYU"
   },
   {
-    "code": 4,
-    "title": "Gel d'Aloe Vera 100% Pur & Bio",
-    "category": "beaute",
-    "featured": false,
-    "img": "img/aloe.jpg",
-    "hackMethod": "Technique de scellage d'hydratation végétale : appliquer sur cheveux humides pour retenir l'eau au cœur de la fibre sans les silicones synthétiques qui étouffent les pointes.",
-    "quote": "Le secret naturel pour hydrater intensément les cheveux secs et apaiser la peau.",
-    "verdict": "Pressé à froid sans additifs. Répare la fibre capillaire et élimine les pointes sèches dès la première application.",
-    "features": [
-      "✓ Certifié Bio & Vegan",
-      "✓ Flacon pompe grand format très économique",
-      "✓ Multi-usage : masque cheveux, corps et visage"
-    ],
-    "amazonUrl": "https://amzn.to/4rxiNnO"
-  },
-  {
     "code": 14,
     "title": "La Pierre d'Argent Universelle",
     "category": "nettoyage",
